@@ -11,7 +11,8 @@
 ---
 
 ### 🖥️ Main Interface Preview
-<img width="1341" height="849" alt="Screenshot 2026-12-09 163637" src="https://github.com/user-attachments/assets/c0cf41ed-4d6e-40b2-8534-15d019bf0995" />
+<img width="1576" height="998" alt="75dd8c17-3500-4e84-9532-fa2d251cb7f3" src="https://github.com/user-attachments/assets/ec122f55-73d4-496b-9323-2e5ae64ad73f" />
+
 
 ---
 
