@@ -69,7 +69,7 @@
 
 ### 📥 Download & Installation
 
-1. Visit the [**Releases**](https://github.com/PhiloLuk/Seno/releases) page on the right side of this repository.
+1. Visit the [**Releases**](https://github.com/PhiloLuk/Seno-Browser/releases/download/v1.4.0/PLK_Seno_Setup.exe) page on the right side of this repository.
 2. Download **`PLK_Seno_Setup.exe`** (Installer) or the **Portable `.zip`** archive.
 3. Run the installer or extract the portable folder to launch SENO immediately.
 
