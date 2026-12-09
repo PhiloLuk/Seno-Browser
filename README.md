@@ -78,7 +78,7 @@
 ### 💻 System Requirements
 * **OS:** Windows 10 or Windows 11 (64-bit)
 * **Runtime:** .NET 8 & Microsoft Edge WebView2 Runtime (pre-installed on Windows 11)
-
+*(Optional)* Install the [**Seno Vault Companion Extension**](https://github.com/PhiloLuk/Seno/releases/download/v1.4/SenoVaultExtension.zip) on Chrome, Edge, or Firefox for automatic 2-way sync.
 ---
 
 ### 🔒 License & Copyright
